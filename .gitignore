@@ -1,0 +1,6 @@
+﻿.env
+.venv
+*.pt
+uploads/
+evidence/
+__pycache__/
