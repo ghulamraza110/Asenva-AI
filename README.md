@@ -20,3 +20,6 @@ KitchenWala is an automated, real-time compliance monitoring system designed for
 
 ## Project Status
 Currently in development as part of corporate project requirements.
+
+## Website
+The public website lives in [`website/`](website/README.md), with setup and Vercel deployment steps. It is branded PurezaWala, the product's new name.
