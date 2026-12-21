@@ -1,6 +1,6 @@
-Place your branding files here:
+Asenva AI branding files:
 
-logo.png  -> fallback login logo image
-logo.mp4  -> looping login animation
-
-The login page automatically tries logo.mp4 first and uses logo.png as fallback/poster.
+logo.svg       -> full logo, white on transparent (login page)
+logo-mark.svg  -> hexagon and aperture only (dashboard header, browser tab)
+logo.png       -> full logo on black (README, sharing)
+logo.mp4       -> old KitchenWala animation, no longer used

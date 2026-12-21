@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { nav, notFoundMeta, pages, site } from "../site";
-import { Logo } from "./Logo";
+import { FullLogo, Logo } from "./Logo";
 
 const tones: Record<string, string> = {
   "/": "bg-forest text-white border-white/12",
@@ -51,7 +51,7 @@ export function Layout() {
       </a>
       <header className={`sticky top-0 z-50 border-b ${tone}`}>
         <div className="wrap flex h-[4.25rem] items-center justify-between gap-6">
-          <Link to="/" aria-label="PurezaWala home" className="flex">
+          <Link to="/" aria-label="Asenva AI home" className="flex">
             <Logo />
           </Link>
           <nav aria-label="Main" className="hidden items-center gap-7 text-[0.975rem] font-medium lg:flex">
@@ -117,7 +117,7 @@ export function Layout() {
       <footer className="bg-coal text-white">
         <div className="wrap grid gap-12 py-16 md:grid-cols-[1.6fr_1fr_1fr] lg:py-20">
           <div>
-            <Logo />
+            <FullLogo className="h-32 w-auto" />
             <p className="mt-6 max-w-sm text-lg font-semibold">
               {site.tagline.split(/(?<=\.) /).map((part) => (
                 <span key={part} className="block">
@@ -160,7 +160,7 @@ export function Layout() {
         </div>
         <div className="border-t border-white/12">
           <div className="wrap flex flex-wrap justify-between gap-x-8 gap-y-2 py-6 text-sm text-white/60">
-            <p>© 2026 PurezaWala</p>
+            <p>© 2026 Asenva AI</p>
             <p>
               Kitchen photographs from Unsplash.{" "}
               <Link to="/about#credits" className="link">

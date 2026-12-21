@@ -32,7 +32,7 @@ export function Contact() {
 
   const asText = order.map((k) => `${k[0].toUpperCase()}${k.slice(1)}: ${values[k].trim()}`).join("\n");
   const mailto = site.contactEmail
-    ? `mailto:${site.contactEmail}?subject=${encodeURIComponent("PurezaWala demo request")}&body=${encodeURIComponent(asText)}`
+    ? `mailto:${site.contactEmail}?subject=${encodeURIComponent("Asenva AI demo request")}&body=${encodeURIComponent(asText)}`
     : "";
 
   function change(key: Field, value: string) {

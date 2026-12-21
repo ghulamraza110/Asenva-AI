@@ -281,7 +281,7 @@ export function Demo() {
               <p className="mt-3 max-w-2xl text-white/75">
                 {mode === "recorded"
                   ? "A recording, not a live kitchen. The footage is AI-generated; the boxes, worker numbers, log and screenshots are unedited output from our detector."
-                  : "Live mode sends footage to the PurezaWala AI server and shows what comes back."}
+                  : "Live mode sends footage to the Asenva AI server and shows what comes back."}
               </p>
             </div>
             <div role="group" aria-label="Mode" className="grid grid-cols-2 border border-white/30">

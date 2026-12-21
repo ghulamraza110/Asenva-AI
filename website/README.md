@@ -1,6 +1,6 @@
-# PurezaWala website
+# Asenva AI website
 
-The public website for PurezaWala. React, TypeScript, Vite and Tailwind CSS, pre-rendered to static HTML.
+The public website for Asenva AI. React, TypeScript, Vite and Tailwind CSS, pre-rendered to static HTML.
 It works on its own: the Python AI application in `../app` does not need to be running or deployed.
 
 ## Run it locally

@@ -1,7 +1,9 @@
-# KitchenWala: AI-Powered Hygiene Compliance Monitor
+![Asenva AI](app/static/assets/logo.png)
+
+# Asenva AI: Hygiene Compliance Monitor
 
 ## Overview
-KitchenWala is an automated, real-time compliance monitoring system designed for commercial kitchens. The system utilizes advanced Computer Vision models to monitor staff compliance, specifically focusing on Personal Protective Equipment (PPE) detection and hygiene protocols to ensure food safety standards.
+Asenva AI is an automated, real-time compliance monitoring system designed for commercial kitchens. The system utilizes advanced Computer Vision models to monitor staff compliance, specifically focusing on Personal Protective Equipment (PPE) detection and hygiene protocols to ensure food safety standards.
 
 ## Features
 * **Real-Time Monitoring:** Continuous video analysis of kitchen environments.
@@ -22,4 +24,4 @@ KitchenWala is an automated, real-time compliance monitoring system designed for
 Currently in development as part of corporate project requirements.
 
 ## Website
-The public website lives in [`website/`](website/README.md), with setup and Vercel deployment steps. It is branded PurezaWala, the product's new name.
+The public website lives in [`website/`](website/README.md), with setup and Vercel deployment steps.

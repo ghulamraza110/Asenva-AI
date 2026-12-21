@@ -29,7 +29,7 @@ export function Product() {
             A second pair of eyes on the line.
           </h1>
           <p className="max-w-md self-end text-lg">
-            PurezaWala is software that watches kitchen video, checks each person for protective wear, and keeps a
+            Asenva AI is software that watches kitchen video, checks each person for protective wear, and keeps a
             record of what it finds. You supply the camera.
           </p>
         </div>

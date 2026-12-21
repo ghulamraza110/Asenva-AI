@@ -21,7 +21,7 @@ export function Industries() {
         </h1>
         <div className="mt-10 grid gap-x-12 gap-y-8 lg:grid-cols-[1fr_1.4fr]">
           <p className="max-w-md text-lg">
-            These are the places PurezaWala is being built for, and what we think it can do in each one.
+            These are the places Asenva AI is being built for, and what we think it can do in each one.
           </p>
           <ul className="flex flex-wrap content-start gap-x-6 gap-y-2 text-lg">
             {industries.map((item) => (

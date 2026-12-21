@@ -26,7 +26,7 @@ function head({ path, title, description }, index = true) {
     `<meta property="og:image" content="${origin}/og.png" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="PurezaWala. ${esc(site.tagline)}" />`,
+    `<meta property="og:image:alt" content="Asenva AI. ${esc(site.tagline)}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
   ];
   if (!index) tags.push(`<meta name="robots" content="noindex" />`);

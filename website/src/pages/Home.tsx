@@ -40,7 +40,7 @@ export function Home() {
             <div className="flex flex-col justify-between gap-8">
               <div>
                 <p className="max-w-md text-lg text-white/80">
-                  PurezaWala watches kitchen video so your team doesn’t have to. When someone is missing an apron,
+                  Asenva AI watches kitchen video so your team doesn’t have to. When someone is missing an apron,
                   gloves, a hairnet or a mask, or is on their phone, it writes the ticket.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
@@ -200,7 +200,7 @@ export function Home() {
                     Walk-round checks
                   </th>
                   <th scope="col" className="py-4 text-lg font-semibold">
-                    With PurezaWala
+                    With Asenva AI
                   </th>
                 </tr>
               </thead>
@@ -225,7 +225,7 @@ export function Home() {
                   <span className="font-semibold">Walk-round:</span> {before}
                 </dd>
                 <dd className="mt-1">
-                  <span className="font-semibold">PurezaWala:</span> {after}
+                  <span className="font-semibold">Asenva AI:</span> {after}
                 </dd>
               </div>
             ))}
@@ -299,7 +299,7 @@ export function Home() {
       </section>
 
       <Cta title="Show us your kitchen. We’ll show you what it sees.">
-        PurezaWala is in active development. We’re looking for kitchens willing to look at it with us and say what’s
+        Asenva AI is in active development. We’re looking for kitchens willing to look at it with us and say what’s
         missing.
       </Cta>
     </>

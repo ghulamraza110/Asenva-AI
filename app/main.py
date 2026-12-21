@@ -28,7 +28,7 @@ SECRET_KEY = os.getenv("SECRET_KEY", "change-this-secret-key")
 UPLOAD_DIR = BASE_DIR / "uploads"
 UPLOAD_DIR.mkdir(exist_ok=True)
 
-app = FastAPI(title="KitchenWala PPE Monitoring")
+app = FastAPI(title="Asenva AI PPE Monitoring")
 app.add_middleware(SessionMiddleware, secret_key=SECRET_KEY, same_site="lax")
 app.mount("/static", StaticFiles(directory=BASE_DIR / "app" / "static"), name="static")
 app.mount("/evidence", StaticFiles(directory=BASE_DIR / "evidence"), name="evidence")
@@ -211,7 +211,7 @@ async def api_logs():
 async def download_csv():
     csv_path = BASE_DIR / "evidence" / "violation_log.csv"
     detector.export_csv(csv_path)
-    return FileResponse(csv_path, media_type="text/csv", filename="kitchenwala_violation_log.csv")
+    return FileResponse(csv_path, media_type="text/csv", filename="asenva_ai_violation_log.csv")
 
 
 if __name__ == "__main__":

@@ -40,7 +40,7 @@ export function Architecture() {
         role="img"
         aria-labelledby="arch-title arch-desc"
       >
-        <title id="arch-title">PurezaWala system architecture</title>
+        <title id="arch-title">Asenva AI system architecture</title>
         <desc id="arch-desc">
           Video is decoded by OpenCV. Each analysed frame goes to two models in parallel: YOLOv11 for people and phones,
           followed by ByteTrack, and a custom YOLOv8 for protective wear. Results are matched per person, counted over

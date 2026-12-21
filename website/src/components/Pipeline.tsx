@@ -24,7 +24,7 @@ const steps = [
   {
     name: "Video input",
     title: "One frame in five",
-    body: "PurezaWala reads a video file, a still image or a webcam. For video it analyses every fifth frame, which is plenty for people moving around a kitchen.",
+    body: "Asenva AI reads a video file, a still image or a webcam. For video it analyses every fifth frame, which is plenty for people moving around a kitchen.",
     note: `This is analysed frame ${FRAME.n}, ${FRAME.t.toFixed(1)} seconds into the clip.`,
   },
   {

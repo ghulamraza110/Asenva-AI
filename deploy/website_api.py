@@ -1,4 +1,4 @@
-"""Server entry point for connecting the PurezaWala website to the AI backend.
+"""Server entry point for connecting the Asenva AI website to the AI backend.
 
 Serves the existing application unchanged and adds one thing the browser needs:
 permission for the website's address to call it (CORS).

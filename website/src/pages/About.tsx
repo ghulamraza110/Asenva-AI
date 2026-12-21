@@ -27,11 +27,7 @@ export function About() {
           <div className="max-w-xl space-y-4 text-lg">
             <p>
               Most kitchens have good rules. What they don’t have is someone free to check them at eight on a Friday
-              night. We’re building PurezaWala to do that part.
-            </p>
-            <p className="text-steel">
-              <em className="text-ink">Pureza</em> is Spanish and Portuguese for purity. A{" "}
-              <em className="text-ink">wala</em>, in Urdu and Punjabi, is the person you go to for something.
+              night. We’re building Asenva AI to do that part.
             </p>
           </div>
         </div>
@@ -108,7 +104,7 @@ export function About() {
           <div>
             <h2 className="heading text-[clamp(1.9rem,3.4vw,3rem)]">Where we are</h2>
             <p className="mt-6 max-w-lg text-lg text-white/75">
-              PurezaWala is an early-stage project under active development. The detection pipeline, tracking,
+              Asenva AI is an early-stage project under active development. The detection pipeline, tracking,
               confirmation rule and dashboard all run today, on test footage. The next step is a working commercial
               kitchen, with people who can tell us what we’ve missed.
             </p>
@@ -127,7 +123,7 @@ export function About() {
       <section id="credits" className="wrap scroll-mt-20 py-16">
         <h2 className="text-lg font-semibold">Photo credits</h2>
         <p className="mt-2 max-w-3xl text-steel">
-          Photographs come from Unsplash. They show kitchens in general, not PurezaWala customers. Frames with detection
+          Photographs come from Unsplash. They show kitchens in general, not Asenva AI customers. Frames with detection
           boxes come from our own tests on AI-generated footage.
         </p>
         <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[0.95rem] text-steel">

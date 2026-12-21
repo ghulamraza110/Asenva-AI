@@ -177,7 +177,7 @@ export function LivePanel() {
           </span>
         </div>
         <p className="mt-4 max-w-2xl text-sm text-white/65">
-          Files you choose are sent to the PurezaWala AI server, which may keep screenshots of violations. Only upload
+          Files you choose are sent to the Asenva AI server, which may keep screenshots of violations. Only upload
           footage you have permission to share.
         </p>
         {error && (
